@@ -1,0 +1,1 @@
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/.sonarqube/out/0

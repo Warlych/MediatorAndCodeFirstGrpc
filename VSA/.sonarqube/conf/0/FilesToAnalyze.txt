@@ -1,0 +1,16 @@
+﻿/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Common/IEndpointConfiguration.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Contracts/NoteCreatedEvent.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Domain/Note.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Features/Book/EventHandlers/NoteCreatedEventHandler.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Features/Notes/Create/CreateNotes.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Features/Notes/GetAll/GetAllNotes.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Infrastructure/MemoryList.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/PipelineBehaviours/LoggingBehaviour.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Program.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/obj/Debug/net10.0/VSA.GlobalUsings.g.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/obj/Debug/net10.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/obj/Debug/net10.0/VSA.AssemblyInfo.cs
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/appsettings.Development.json
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/appsettings.json
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/http.http
+/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/Properties/launchSettings.json

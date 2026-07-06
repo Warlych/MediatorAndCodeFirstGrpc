@@ -1,0 +1,1 @@
+JR=/Users/warlych/dotnet/MediatorAndCodeFirstGrpc/VSA/VSA.csprojòCSharp14
